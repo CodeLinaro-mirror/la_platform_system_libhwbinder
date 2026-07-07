@@ -4,7 +4,8 @@
       "name": "libbinderthreadstateutils_test"
     },
     {
-      "name": "SettingsGoogleUnitTests"
+      "name": "SettingsGoogleUnitTests",
+      "keywords": ["internal"]
     },
     {
       "name": "CtsOsTestCases_cts_hwbindertest"
